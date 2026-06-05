@@ -30,7 +30,7 @@ except Exception as e:
     print(f"❌ [CẢNH BÁO LỖI]: {e}")
 
 # 2. CẤU HÌNH GEMINI API (Lõi AI)
-os.environ["GOOGLE_API_KEY"] = os.getenv("API_KEY", "AIzaSyCSHEs_dIp_690FkvLdlaBbI1B3ufTpHzk")
+os.environ["GOOGLE_API_KEY"] = os.getenv("API_KEY", "")
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0)
 
 # 3. HÀM XỬ LÝ CHÍNH (Dùng Python thuần)
